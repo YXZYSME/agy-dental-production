@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>Among the bundled dental reference films that contain full spoken interview dialogue (not visual-only beat logs), which practice has the highest number of distinct spoken cues? Return the exact film title.</question>
+    <answer>Summit Ridge Dental</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Locate the bundled reference film where a dentist connects the practice's founding year to the 1980s. What exact four-digit founding year is stated in that doctor's dialogue?</question>
+    <answer>1984</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Find the single-doctor dialogue reference film in which the dentist returns to a family care standard near the end by mentioning the treatment he would offer a parent. What is that dentist's full name as listed in the transcript?</question>
+    <answer>Dr. Thomas Chen</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Search the bundled reference corpus for the visual beat log that opens with an aerial establishing shot featuring a local municipal water tower. What is the exact film ID of that reference film?</question>
+    <answer>meadowbrook_dental_care</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Across all eight bundled reference films, find the film whose dialogue begins immediately at timestamp 00:00:00 with a doctor introducing herself before any exterior B-roll. How many spoken dialogue cues does that film contain?</question>
+    <answer>14</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Among the five visual-only reference films (where spoken dialogue is marked unavailable), which film has the latest final timestamp in the corpus? Return its exact film ID.</question>
+    <answer>pinecrest_family_dentistry</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many distinct bundled reference films mention a CEREC chairside milling system in either their visual notes or dialogue cues? Return only the integer count.</question>
+    <answer>4</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using exact rational 30000/1001 drop-frame SMPTE arithmetic, how many integer frames have elapsed from 00:00:00;00 to 00:10:00;00?</question>
+    <answer>17982</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>A silent B-roll clip of exactly 900 frames recorded at 60000/1001 is conformed once to a 30000/1001 timeline for half-speed slow motion. What is the exact conformed duration in Premiere Pro ticks (254016000000 ticks per second)?</question>
+    <answer>7628100480000</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Convert the Premiere Pro tick value 12713500800000 to non-drop-frame SMPTE timecode on a 24000/1001 timeline. Return only the HH:MM:SS:FF string.</question>
+    <answer>00:00:50:00</answer>
+  </qa_pair>
+</evaluation>

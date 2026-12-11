@@ -1,0 +1,35 @@
+{
+  "name": "dental-production-mcp-server",
+  "version": "1.0.0",
+  "description": "Deterministic MCP server for dental practice video production: transcript parsing, verbatim select verification, rational timecode arithmetic, reference film corpus search, project card tracking, and ffprobe/LUFS export QC.",
+  "author": "YXZYS (https://saengil.ai)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/bundle.cjs",
+  "scripts": {
+    "build:tsc": "tsc",
+    "build:bundle": "esbuild src/index.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/bundle.cjs",
+    "build": "npm run build:tsc && npm run build:bundle",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/bundle.cjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.2"
+  },
+  "x-saengil": {
+    "tier": "development",
+    "org": "yxzys",
+    "context": "personal"
+  }
+}

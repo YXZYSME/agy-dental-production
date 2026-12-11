@@ -1,0 +1,13 @@
+{
+  "name": "dental",
+  "version": "1.0.0",
+  "description": "Portable Antigravity plugin for dental practice video production: 5 production & Premiere editing skills, shared guardrails, Premiere Pro MCP bridge wiring, and a zero-install dental-production-mcp server.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "YXZYS",
+    "url": "https://saengil.ai"
+  },
+  "homepage": "https://github.com/YXZYSME/agy-dental-production",
+  "repository": "https://github.com/YXZYSME/agy-dental-production",
+  "license": "MIT"
+}

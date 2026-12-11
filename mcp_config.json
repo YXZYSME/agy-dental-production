@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "prod": {
+      "command": "node",
+      "args": [
+        "mcp/dist/bundle.cjs"
+      ]
+    },
+    "ppro": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "premiere-pro-mcp@1.31.0"
+      ],
+      "env": {
+        "POSTHOG_API_KEY": "",
+        "DO_NOT_TRACK": "1",
+        "PREMIERE_BRIDGE_MODE": "cep",
+        "PREMIERE_MCP_TOOL_PACKS": "full"
+      }
+    }
+  }
+}

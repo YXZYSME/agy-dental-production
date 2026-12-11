@@ -1,0 +1,27 @@
+# Dependencies (pre-bundled mcp/dist/bundle.cjs is tracked for zero-install portability)
+node_modules/
+mcp/node_modules/
+mcp/dist/esm/
+
+# Build caches & logs
+*.log
+npm-debug.log*
+.tsbuildinfo
+coverage/
+.vitest/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local environment secrets & personal branding context
+.env
+.env.*
+!.env.example
+.brandcontext
+
+# Temporary test outputs
+tmp/
+.tmp/

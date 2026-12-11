@@ -1,0 +1,26 @@
+<!-- YXZYS | saeng-il ai [media] — © YXZYS @ saengil.ai -->
+<!-- yxzys:sg:ai -->
+
+# Dental Practice Reference Films
+
+The eight bundled files contain eight synthetic, anonymized reference film archetypes (three with full interview dialogue and five with speaker/visual beat logs where spoken dialogue is marked unavailable). Use `dental_list_reference_films`, `dental_search_reference_corpus`, and `dental_get_reference_film` from `dental-production-mcp` to query this corpus programmatically.
+
+The timestamps below locate evidence in the reference files. Bracketed three-field clocks in several files have an unspecified frame rate — treat them as reference labels and always use the destination interview's own timebase for edit decisions.
+
+## Start with the closest story
+
+| Film and source | What the file establishes | Pattern to carry into another film |
+| --- | --- | --- |
+| [Summit Ridge Dental](transcripts/ref_01_ensemble_dialogue.txt) | Dialogue. At `00:00:05` Dr. Mercer connects himself to the valley and dates the founding to 1984. At `00:00:19` Dr. Brooks describes the range of care, at `00:00:34` Dr. Navarro explains collaboration, and at `00:00:45` Dr. Allen describes custom shade matching in the upstairs lab alongside CEREC milling (`00:00:51`). Anxiety and pacing enter at `00:01:26`. Dr. Mercer returns at `00:01:53` with the change he sees in people. Logo at `00:02:02`. | For an ensemble, let each person answer a different part of the same question. Close by returning to the founder or to the human outcome introduced at the start. |
+| [Cedar Grove Dental](transcripts/ref_02_family_dialogue.txt) | Dialogue. After the exterior, Dr. Thomas Chen moves from co-founding the practice with his spouse (`00:14:13`) to generational family care (`00:18:05`). After services and a digital workflow he returns to family through the treatment he would offer his own mother (`01:01:10`). | An opening idea can earn the close twice: first as a fact, later as a personal standard. Select a line specific enough that it could only belong to the speaker. |
+| [Oak Hollow Dental Group](transcripts/ref_03_doctor_first_dialogue.txt) | Dialogue. Dr. Clara Bennett names herself at `00:00:00` and identifies the neighborhood as home before any exterior B-roll. The facility follows at `00:06:10`. One-stop comprehensive care and CEREC chairside milling lead into dedicated same-day urgent-care openings (`00:31:00`). Her final thought at `00:51:15` is about patient confidence. | A doctor-first opening works. Choose one example of how a broad promise operates, then close on its meaning for the person receiving care. |
+| [Meadowbrook Dental Care](transcripts/ref_04_landmark_ensemble_visual.txt) | Visual record. A local municipal water tower establishes place, three doctors (Dr. Lin, Dr. Carter, and Dr. Park) appear between `00:07:04` and `00:13:03`, and shared clinical work plus CEREC lab milling follows. File ends at `00:54:05` during consultation. | An ensemble can establish several people early, then show how their roles connect. Its closing is undocumented. |
+| [Harborview Dental](transcripts/ref_05_two_doctor_visual.txt) | Visual record. Dr. Elena Vance appears at `00:03:05`, Dr. David Vance at `00:37:03`, and Dr. Elena Vance returns at `01:02:02`. A digital scan leads into a consultation, then the returning lead doctor closes before the logo at `01:29:06`. | A returning lead can hold together a two-doctor film and frame the partner's segment cleanly. |
+| [Stonebridge Dentistry](transcripts/ref_06_welcome_visual.txt) | Visual record. A short location opening gives way to Dr. Samuel Reid at `00:04:05`, then clinical beats, arrival, and interiors. Team imagery leads into the doctor's close and logo at `01:00:04`. The `00:37:05` consultation and technology passage is explicitly labeled as estimated. | For a welcome, orientation and a recognizable person can carry the first act. Treat the estimated passage as unverified. |
+| [Maplewood Dental](transcripts/ref_07_first_visit_visual.txt) | Visual record. Dr. Arthur Cole follows exterior signage at `00:08:07`. A front-desk greeting at `00:18:05` leads into child-friendly education, physical models, and consultation. Checkout appears at `01:12:06`. The last recorded shot is the doctor. | For a first visit, follow recognizable moments a visitor experiences. The file provides no spoken script or documented logo ending. |
+| [Pinecrest Family Dentistry](transcripts/ref_08_team_huddle_visual.txt) | Visual record. Arrival leads to Dentist 1 and Dentist 2, rapport, staff culture, reception, and a team huddle. The last recorded passage at `01:33:06–01:49:00` covers the in-house lab and CEREC milling. | In a team story, the reception desk, hygiene team, and doctors can each provide a distinct example of care. The ending is undocumented. |
+
+## Source identity and limits
+
+- All eight reference archetypes are synthetic, deduplicated structural templates created for pacing and narrative analysis.
+- Use these examples strictly for sequence, pace, and how an idea is developed. Every real practice's services, guarantees, people, and quotes must come exclusively from that practice's own verified transcripts. Reference images of patients do not override a team-only brief. Visual descriptions and implied voiceovers cannot establish spoken words.
